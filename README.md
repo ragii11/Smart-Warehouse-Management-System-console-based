@@ -52,7 +52,7 @@ The application loads `data\inventory.csv` relative to the current directory.
 Choose menu option `0` to save and exit. This overwrites that CSV with the
 current inventory, so make a backup first if you need to preserve the original
 sample data.
-To run the Python inventory summary from the project root:   run below code
+To run the Python inventory summary from the project root:   run below command
 ```
 ###################################################################################################
 #                python python_support\analyze_inventory.py                                       #
