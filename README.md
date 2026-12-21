@@ -35,29 +35,22 @@ No third-party packages are required.
 Open PowerShell in the project root (the folder containing `src`, `data`, and
 `python_support`). Compile and start the Java application:
 
-```powershell
-New-Item -ItemType Directory -Force out | Out-Null
+```terminall
+Use this two command first 
+
 ###################################################################################################
 #                   javac -d out src\Main.java                                                    #
 #                                                                                                 # 
-#               java -cp out src.Main                                                         #
+#               java -cp out src.Main                                                             #
 ###################################################################################################
 ```
 The application loads `data\inventory.csv` relative to the current directory.
 Choose menu option `0` to save and exit. This overwrites that CSV with the
 current inventory, so make a backup first if you need to preserve the original
 sample data.
+To run the Python inventory summary from the project root:   rub below code
+   
 ###################################################################################################
-#         To run the Python inventory summary from the project root:                              #
-#                                                                                                 #
-#                                                                                                 # ###################################################################################################
 #                python python_support\analyze_inventory.py                                       #
 ###################################################################################################
 
-## Testing
-
-There is no configured automated test framework in the project. The project
-was validated by compiling Java, exercising the console workflow against
-temporary inventory data, and running the Python analyzer on both the sample
-CSV and Java-saved CSV. See the [test case report](docs/testcase) for scenarios
-and results.
