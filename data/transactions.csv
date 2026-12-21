@@ -1,0 +1,11 @@
+transactionId,dateTime,productId,type,quantity,remarks
+1,2026-12-10T09:00:00,1,ADD,45,Opening stock received
+2,2026-12-11T09:00:00,2,ADD,8,Opening stock received
+3,2026-12-12T09:00:00,3,ADD,120,Opening stock received
+4,2026-12-13T09:00:00,4,ADD,12,Opening stock received
+5,2026-12-14T09:00:00,5,ADD,100,Opening stock received
+6,2026-12-15T09:00:00,6,ADD,36,Opening stock received
+7,2026-12-16T09:00:00,7,ADD,7,Opening stock received
+8,2026-12-17T09:00:00,8,ADD,18,Opening stock received
+9,2026-12-18T09:00:00,9,ADD,4,Opening stock received
+10,2026-12-19T09:00:00,10,ADD,60,Opening stock received

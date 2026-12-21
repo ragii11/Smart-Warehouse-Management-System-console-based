@@ -1,0 +1,11 @@
+id,name,category,quantity,price,reorderLevel,rack,supplier,expiry
+1,Wireless Mouse,Electronics,45,599.00,10,R1,ABC Traders,2027-10-15
+2,Keyboard,Electronics,8,899.00,10,R2,ABC Traders,
+3,Notebook Pack,Stationery,120,150.00,25,R3,Paper House,
+4,Hand Sanitizer,Healthcare,12,75.00,15,R4,MedSupply,2026-12-28
+5,Chocolate,Food,100,200.00,23,R5,Sweet Supply,2027-08-31
+6,USB-C Cable,Electronics,36,299.00,8,R6,TechSource,
+7,Desk Lamp,Electronics,7,1299.00,5,R7,Bright Home,
+8,Water Bottle,Household,18,450.00,6,R8,Daily Goods,
+9,First Aid Kit,Healthcare,4,799.00,5,R9,MedSupply,2027-06-30
+10,Packing Tape,Stationery,60,85.00,12,R10,PackWell,
