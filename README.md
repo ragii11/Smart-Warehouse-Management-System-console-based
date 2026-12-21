@@ -1,3 +1,7 @@
+<img width="880" height="861" alt="Screenshot 2026-12-21 225609" src="https://github.com/user-attachments/assets/ef39e5e2-cf5c-4503-a21b-91599fa2b3c2" />
+<img width="841" height="647" alt="Screenshot 2026-12-21 225701" src="https://github.com/user-attachments/assets/c1ee7b6f-2990-44be-ab64-f1e856801bd7" />
+<img width="1240" height="815" alt="Screenshot 2026-12-21 225634" src="https://github.com/user-attachments/assets/68656922-0883-4b04-8610-f0a3f45baf53" />
+
 # Smart Warehouse Management System
 
 A console-based warehouse inventory program written in Java, with a Python
